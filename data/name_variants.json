@@ -1031,7 +1031,7 @@
  "08e41e13-45b7-425a-a3cd-fffd90be9dac": {
   "canonical": "Chlo\u00e9 Jean",
   "variants": {
-   "Chlo\u00e9 Jean": 4
+   "Chlo\u00e9 Jean": 9
   },
   "needs_review": false
  },
@@ -2446,7 +2446,7 @@
  "1676f986-1e57-4e92-9ed4-5e10656c5164": {
   "canonical": "Jonas Daehler",
   "variants": {
-   "Jonas Daehler": 15
+   "Jonas Daehler": 18
   },
   "needs_review": false
  },
@@ -2495,7 +2495,7 @@
  "16d23275-28ae-40d9-8be2-6492830688a1": {
   "canonical": "Christopher Kostrzewa",
   "variants": {
-   "Christopher Kostrzewa": 5
+   "Christopher Kostrzewa": 7
   },
   "needs_review": false
  },
@@ -3748,7 +3748,7 @@
  "21fb63e5-6247-4fa5-8d30-2c7a86dc4f2c": {
   "canonical": "James Kwan",
   "variants": {
-   "James Kwan": 5
+   "James Kwan": 6
   },
   "needs_review": false
  },
@@ -3909,9 +3909,9 @@
  "22f22db6-c250-4faf-a2c0-ec814a6a8636": {
   "canonical": "Alix Ivy",
   "variants": {
-   "Alix Ivy": 1
+   "Alix Ivy": 4
   },
-  "needs_review": true
+  "needs_review": false
  },
  "22f29e1b-2ba0-4ef1-840c-de2ba4b37139": {
   "canonical": "Parker Eggli",
@@ -3933,6 +3933,13 @@
    "Andy Amattayakul": 7
   },
   "needs_review": false
+ },
+ "2318fc4f-1ee0-4af5-aa2d-da9fce6a8050": {
+  "canonical": "Kara Blair",
+  "variants": {
+   "Kara Blair": 2
+  },
+  "needs_review": true
  },
  "231ac261-1915-4962-a236-81af81619b2f": {
   "canonical": "TG Luan",
@@ -5491,7 +5498,7 @@
  "30eb9a2b-1570-473f-8cf1-0f7c9d21b303": {
   "canonical": "Zane Navratil",
   "variants": {
-   "Zane Navratil": 271
+   "Zane Navratil": 275
   },
   "needs_review": false
  },
@@ -6926,7 +6933,7 @@
  "3d9c8684-953f-4008-b355-b6104ee56a5b": {
   "canonical": "Connor Mogle",
   "variants": {
-   "Connor Mogle": 230
+   "Connor Mogle": 236
   },
   "needs_review": false
  },
@@ -7913,7 +7920,7 @@
  "4553e8f7-d51d-41cd-bc23-752742441bff": {
   "canonical": "Garrison Eaby",
   "variants": {
-   "Garrison Eaby": 133
+   "Garrison Eaby": 140
   },
   "needs_review": false
  },
@@ -7941,7 +7948,7 @@
  "456ccd39-e6fb-4c58-a7ae-dd059b022365": {
   "canonical": "Natalie Araya",
   "variants": {
-   "Natalie Araya": 9
+   "Natalie Araya": 12
   },
   "needs_review": false
  },
@@ -8186,7 +8193,7 @@
  "47cdc6f5-3e06-4249-adde-f588681bb483": {
   "canonical": "Maria Klokotzky",
   "variants": {
-   "Maria Klokotzky": 55
+   "Maria Klokotzky": 59
   },
   "needs_review": false
  },
@@ -8613,7 +8620,7 @@
  "4b63265f-a11b-472e-b40c-f48ea36f6400": {
   "canonical": "Evan Hollinsky",
   "variants": {
-   "Evan Hollinsky": 11
+   "Evan Hollinsky": 15
   },
   "needs_review": false
  },
@@ -9363,7 +9370,7 @@
  "52690a0c-ed4a-4e0b-bf69-4ef416cf7d55": {
   "canonical": "Eric Oncins",
   "variants": {
-   "Eric Oncins": 414
+   "Eric Oncins": 416
   },
   "needs_review": false
  },
@@ -10170,7 +10177,7 @@
  "5883c77e-d6e0-4848-9473-866396578248": {
   "canonical": "Audrey Adele Brown",
   "variants": {
-   "Audrey Adele Brown": 154
+   "Audrey Adele Brown": 158
   },
   "needs_review": false
  },
@@ -10359,9 +10366,9 @@
  "5a106a5c-2ae4-437f-8936-81e94c1c9c48": {
   "canonical": "Lauren Gosling",
   "variants": {
-   "Lauren Gosling": 1
+   "Lauren Gosling": 5
   },
-  "needs_review": true
+  "needs_review": false
  },
  "5a1eed7b-a27a-492f-b91e-890be8cddf3c": {
   "canonical": "Gabriela Leova",
@@ -11096,7 +11103,7 @@
  "608756f6-bfc7-41b5-9cfd-5e69eacfe513": {
   "canonical": "Victoria Dimuzio",
   "variants": {
-   "Victoria Dimuzio": 152
+   "Victoria Dimuzio": 158
   },
   "needs_review": false
  },
@@ -11138,7 +11145,7 @@
  "61126a5b-a685-4315-ad68-7b5e25454513": {
   "canonical": "Lauren Dahm",
   "variants": {
-   "Lauren Dahm": 5
+   "Lauren Dahm": 9
   },
   "needs_review": false
  },
@@ -11292,7 +11299,7 @@
  "62b0999f-d610-4f68-9944-36e8580f346b": {
   "canonical": "Coby Pearce",
   "variants": {
-   "Coby Pearce": 5
+   "Coby Pearce": 7
   },
   "needs_review": false
  },
@@ -11726,7 +11733,7 @@
  "6679adb1-859f-4e6e-a2fa-9a800f5c95a3": {
   "canonical": "AJ Carney",
   "variants": {
-   "AJ Carney": 17
+   "AJ Carney": 21
   },
   "needs_review": false
  },
@@ -12223,7 +12230,7 @@
  "6adb8550-39b0-4945-92bd-6b96cb62831f": {
   "canonical": "Tara Di Giuseppe",
   "variants": {
-   "Tara Di Giuseppe": 7
+   "Tara Di Giuseppe": 12
   },
   "needs_review": false
  },
@@ -12685,7 +12692,7 @@
  "6f3be491-e947-48e5-8ae0-cca7a5347bcb": {
   "canonical": "Kyle Hermetz",
   "variants": {
-   "Kyle Hermetz": 8
+   "Kyle Hermetz": 13
   },
   "needs_review": false
  },
@@ -13063,7 +13070,7 @@
  "72781a5b-7e26-47ae-a581-625e4fa96099": {
   "canonical": "Hudson De Risi",
   "variants": {
-   "Hudson De Risi": 60
+   "Hudson De Risi": 62
   },
   "needs_review": false
  },
@@ -14673,7 +14680,7 @@
  "8085a986-b03a-4c96-9d50-a42d3cba3934": {
   "canonical": "Jacob Bolkowy",
   "variants": {
-   "Jacob Bolkowy": 28
+   "Jacob Bolkowy": 29
   },
   "needs_review": false
  },
@@ -15164,9 +15171,9 @@
  "84d04252-b8be-4d71-9757-83ec1467541f": {
   "canonical": "Billy McNutt",
   "variants": {
-   "Billy McNutt": 2
+   "Billy McNutt": 5
   },
-  "needs_review": true
+  "needs_review": false
  },
  "84e3d422-1053-482a-8099-ed07c3cd2595": {
   "canonical": "Aidan Rideout",
@@ -15192,7 +15199,7 @@
  "850116be-7d0f-4325-ab06-1f37dd3d1c7e": {
   "canonical": "Steve Deakin",
   "variants": {
-   "Steve Deakin": 109
+   "Steve Deakin": 113
   },
   "needs_review": false
  },
@@ -15357,6 +15364,13 @@
   },
   "needs_review": true
  },
+ "869cc3d2-8d6a-44a9-aa3e-7a97191a2bb1": {
+  "canonical": "Heidi Blackwell",
+  "variants": {
+   "Heidi Blackwell": 3
+  },
+  "needs_review": false
+ },
  "86b675ce-13a7-4cea-a280-be20a54e0d30": {
   "canonical": "Sean Munoz",
   "variants": {
@@ -15381,7 +15395,7 @@
  "86e1b9d3-15ea-4b76-b488-d3135e78aa7c": {
   "canonical": "Wade Heerboth",
   "variants": {
-   "Wade Heerboth": 104
+   "Wade Heerboth": 105
   },
   "needs_review": false
  },
@@ -16707,6 +16721,13 @@
    "Roscoe Bellamy": 265
   },
   "needs_review": false
+ },
+ "925e1647-b53b-4b1a-9c8b-7f07e206ad52": {
+  "canonical": "Hanne Poulsen",
+  "variants": {
+   "Hanne Poulsen": 2
+  },
+  "needs_review": true
  },
  "9261ba95-53e1-4e77-8b98-84f0559c62f1": {
   "canonical": "Paul Davis",
@@ -18897,7 +18918,7 @@
  "a6f57d71-bf90-48fc-b05b-abe66980a132": {
   "canonical": "Mike Radermacher",
   "variants": {
-   "Mike Radermacher": 178
+   "Mike Radermacher": 183
   },
   "needs_review": false
  },
@@ -19954,7 +19975,7 @@
  "aecc444f-b367-499e-8430-acf83b216ec0": {
   "canonical": "Anna Tozin",
   "variants": {
-   "Anna Tozin": 7
+   "Anna Tozin": 10
   },
   "needs_review": false
  },
@@ -20164,7 +20185,7 @@
  "b1254256-f3ac-46db-b28c-4dd0c6955ea0": {
   "canonical": "Eileen Wang",
   "variants": {
-   "Eileen Wang": 31
+   "Eileen Wang": 35
   },
   "needs_review": false
  },
@@ -20234,7 +20255,7 @@
  "b1ab7d76-a859-4136-8405-3ed7c9be287a": {
   "canonical": "Mari Humberg",
   "variants": {
-   "Mari Humberg": 343
+   "Mari Humberg": 349
   },
   "needs_review": false
  },
@@ -20339,7 +20360,7 @@
  "b29911d0-207c-41c7-b526-e24c7530f02b": {
   "canonical": "Marie-Pier Huet",
   "variants": {
-   "Marie-Pier Huet": 8
+   "Marie-Pier Huet": 12
   },
   "needs_review": false
  },
@@ -21207,7 +21228,7 @@
  "bb4de7dc-9f25-4218-a601-318492e0884c": {
   "canonical": "Usama Khalid",
   "variants": {
-   "Usama Khalid": 129
+   "Usama Khalid": 130
   },
   "needs_review": false
  },
@@ -21466,7 +21487,7 @@
  "bd2fb073-baa9-429d-9f65-269b9f10ce0a": {
   "canonical": "Jack Olmstead",
   "variants": {
-   "Jack Olmstead": 5
+   "Jack Olmstead": 8
   },
   "needs_review": false
  },
@@ -22082,7 +22103,7 @@
  "c2c74ae6-6b11-4a40-80e6-b7b924d2d83f": {
   "canonical": "Matthew Finnerty",
   "variants": {
-   "Matthew Finnerty": 118
+   "Matthew Finnerty": 120
   },
   "needs_review": false
  },
@@ -22670,7 +22691,7 @@
  "c84377c6-b0ca-42dd-bc1a-2fd3d3c4ef9f": {
   "canonical": "Ryan Torresin",
   "variants": {
-   "Ryan Torresin": 114
+   "Ryan Torresin": 121
   },
   "needs_review": false
  },
@@ -22916,7 +22937,7 @@
  "caac2b05-dbec-442d-a2d3-ed3c928d73b5": {
   "canonical": "Albane Queinnec",
   "variants": {
-   "Albane Queinnec": 1
+   "Albane Queinnec": 2
   },
   "needs_review": true
  },
@@ -23028,7 +23049,7 @@
  "cb9ea037-f204-4216-ac56-930a01009166": {
   "canonical": "Matt Burkhardt",
   "variants": {
-   "Matt Burkhardt": 174
+   "Matt Burkhardt": 179
   },
   "needs_review": false
  },
@@ -23189,7 +23210,7 @@
  "cca38e2d-faaf-4de4-b2e2-3b5aafc45f35": {
   "canonical": "Nathan Dover",
   "variants": {
-   "Nathan Dover": 5
+   "Nathan Dover": 7
   },
   "needs_review": false
  },
@@ -23777,7 +23798,7 @@
  "d1cae50a-fc6e-4fcd-a968-e26048c36c67": {
   "canonical": "Xavier Richard",
   "variants": {
-   "Xavier Richard": 22
+   "Xavier Richard": 29
   },
   "needs_review": false
  },
@@ -24288,7 +24309,7 @@
  "d69ec633-93c9-4d07-8870-be9f5acd5330": {
   "canonical": "Rachel Rettger",
   "variants": {
-   "Rachel Rettger": 117
+   "Rachel Rettger": 119
   },
   "needs_review": false
  },
@@ -25066,7 +25087,7 @@
  "de1e42f5-12f2-45d7-ab06-3a28429d5648": {
   "canonical": "Maxine Joly-Chevrier",
   "variants": {
-   "Maxine Joly-Chevrier": 4
+   "Maxine Joly-Chevrier": 9
   },
   "needs_review": false
  },
@@ -26355,7 +26376,7 @@
  "e96d9339-cfb6-473d-bcb3-23f2887a3e0f": {
   "canonical": "John Lucian Goins",
   "variants": {
-   "John Lucian Goins": 199
+   "John Lucian Goins": 202
   },
   "needs_review": false
  },
@@ -26454,6 +26475,13 @@
   "canonical": "Kush Vasaiwala",
   "variants": {
    "Kush Vasaiwala": 2
+  },
+  "needs_review": true
+ },
+ "ea66e698-8542-4d19-a1c0-346efb446c44": {
+  "canonical": "Jackie Leskovar",
+  "variants": {
+   "Jackie Leskovar": 2
   },
   "needs_review": true
  },
@@ -26996,6 +27024,13 @@
   },
   "needs_review": false
  },
+ "ef7550fc-f6ea-4bff-8f89-230d18224532": {
+  "canonical": "Michelle Li",
+  "variants": {
+   "Michelle Li": 2
+  },
+  "needs_review": true
+ },
  "ef7deb1d-5f94-4563-8d32-cf5555e1a71f": {
   "canonical": "Sebastian Gutierrez",
   "variants": {
@@ -27251,7 +27286,7 @@
  "f13c20c3-1fed-4a9e-abec-f3f3bf1f8f91": {
   "canonical": "Anne-Sophie Courteau",
   "variants": {
-   "Anne-Sophie Courteau": 151
+   "Anne-Sophie Courteau": 157
   },
   "needs_review": false
  },
@@ -27916,7 +27951,7 @@
  "f6e249dc-5bb9-483a-a99f-df364df93341": {
   "canonical": "Kelly Goodnow",
   "variants": {
-   "Kelly Goodnow": 139
+   "Kelly Goodnow": 144
   },
   "needs_review": false
  },
@@ -27979,7 +28014,7 @@
  "f76f4ac5-e3cc-4fe6-a4bc-a968b8b991b1": {
   "canonical": "Alex Walker",
   "variants": {
-   "Alex Walker": 269
+   "Alex Walker": 276
   },
   "needs_review": false
  },
@@ -28007,7 +28042,7 @@
  "f7bfa4a2-ad90-4878-81cd-0885df20c474": {
   "canonical": "Alexis Debol",
   "variants": {
-   "Alexis Debol": 8
+   "Alexis Debol": 14
   },
   "needs_review": false
  },
