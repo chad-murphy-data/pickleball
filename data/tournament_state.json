@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "mlp": null,
  "ppa": [
   {
@@ -1637,20 +1637,20 @@
         "John Lucian Goins",
         "Victoria Dimuzio"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
          11,
          10,
-         3,
+         11,
          0,
          0
         ],
         [
          6,
          12,
-         1,
+         3,
          0,
          0
         ]
@@ -1702,39 +1702,39 @@
        "round": 5,
        "round_text": "Finals",
        "match_no": 38,
-       "seed1": 0,
+       "seed1": 1,
        "seed2": 3,
        "best_of": 3,
        "p1": [
-        "",
-        ""
+        "52690a0c-ed4a-4e0b-bf69-4ef416cf7d55",
+        "d69ec633-93c9-4d07-8870-be9f5acd5330"
        ],
        "p2": [
         "30eb9a2b-1570-473f-8cf1-0f7c9d21b303",
         "f6e249dc-5bb9-483a-a99f-df364df93341"
        ],
        "n1": [
-        "",
-        ""
+        "Eric Oncins",
+        "Rachel Rettger"
        ],
        "n2": [
         "Zane Navratil",
         "Kelly Goodnow"
        ],
        "winner": 1,
-       "completed_type": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
-         0,
+         7,
+         11,
+         11,
          0,
          0
         ],
         [
-         0,
-         0,
-         0,
+         11,
+         1,
+         9,
          0,
          0
         ]
@@ -1745,37 +1745,37 @@
        "round_text": "Bronze",
        "match_no": 37,
        "seed1": 5,
-       "seed2": 0,
+       "seed2": 6,
        "best_of": 3,
        "p1": [
         "c84377c6-b0ca-42dd-bc1a-2fd3d3c4ef9f",
         "f76f4ac5-e3cc-4fe6-a4bc-a968b8b991b1"
        ],
        "p2": [
-        "",
-        ""
+        "4553e8f7-d51d-41cd-bc23-752742441bff",
+        "f13c20c3-1fed-4a9e-abec-f3f3bf1f8f91"
        ],
        "n1": [
         "Ryan Torresin",
         "Alex Walker"
        ],
        "n2": [
-        "",
-        ""
+        "Garrison Eaby",
+        "Anne-Sophie Courteau"
        ],
-       "winner": 2,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
         ],
         [
-         0,
-         0,
+         8,
+         1,
          0,
          0,
          0
