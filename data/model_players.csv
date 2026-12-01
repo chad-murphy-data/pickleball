@@ -1990,8 +1990,8 @@ idx,player_id,full_name,gender
 1988,cca38e2d-faaf-4de4-b2e2-3b5aafc45f35,Nathan Dover,M
 1989,30ea1f10-cfdb-4135-9ae6-fa4ff2849fa2,Marc St-Pierre,M
 1990,75bb3191-4a7e-487f-bf64-38c2c64dc77c,Marie-Christine Salvas,
-1991,de1e42f5-12f2-45d7-ab06-3a28429d5648,Maxine Joly-Chevrier,
-1992,08e41e13-45b7-425a-a3cd-fffd90be9dac,Chloé Jean,
+1991,de1e42f5-12f2-45d7-ab06-3a28429d5648,Maxine Joly-Chevrier,F
+1992,08e41e13-45b7-425a-a3cd-fffd90be9dac,Chloé Jean,F
 1993,099343f6-bfac-4b64-bc1c-11439d59152d,Alex Manley,
 1994,ae2a907e-e44d-4457-b4e6-999b518fd135,Madyson Peav,F
 1995,d3258afc-9366-4eaf-83a3-eb32144c4867,Stuti Sinha,F
@@ -2076,3 +2076,29 @@ idx,player_id,full_name,gender
 2074,2f17f9d8-4e66-4fb5-a2fd-a226f59bac5a,Hanna Duncan,F
 2075,2061e357-a240-4c00-aff9-ff14642cc983,Carson Miles,M
 2076,39c6dffa-e4d5-4a2c-9dd3-e4dd11084bd7,Clement Hamel,M
+2077,aecc444f-b367-499e-8430-acf83b216ec0,Anna Tozin,F
+2078,22f22db6-c250-4faf-a2c0-ec814a6a8636,Alix Ivy,F
+2079,33b49fe2-ce63-4aa1-a19d-d5c97784487a,Peter Hull,M
+2080,f6f5c29a-6d8c-4ec3-a20d-d1842fc1d99e,Denver Carter,M
+2081,14d68b92-48a4-4f84-a7cc-0fc349a83b3a,Siu Chuen Lam,M
+2082,4a954ef5-5185-4de3-b215-24b8de89fc88,Tuan Bui,M
+2083,21fb63e5-6247-4fa5-8d30-2c7a86dc4f2c,James Kwan,M
+2084,bd2fb073-baa9-429d-9f65-269b9f10ce0a,Jack Olmstead,M
+2085,077d901c-2a35-4a77-b5bb-9295fab76406,Daniel Hoang,M
+2086,5a106a5c-2ae4-437f-8936-81e94c1c9c48,Lauren Gosling,F
+2087,43009644-51e2-4205-ade5-98a9f0540262,Matt Kiss,M
+2088,0786ccab-188a-4a6c-94a9-1f068f6cb403,Jeremy J I,M
+2089,dd393caf-e3b8-4b98-a3aa-1a1441fc0329,Mitchell Rowley,M
+2090,16d23275-28ae-40d9-8be2-6492830688a1,Christopher Kostrzewa,M
+2091,12eb401a-dc56-4574-942a-74cdb4b1af61,Roy Wales,M
+2092,84d04252-b8be-4d71-9757-83ec1467541f,Billy McNutt,M
+2093,fe6c2943-d1c5-4646-8512-bdeef5971537,Emmett Blois,M
+2094,caac2b05-dbec-442d-a2d3-ed3c928d73b5,Albane Queinnec,F
+2095,430e03d6-e94b-4950-bb97-3c80035bf834,Andrew McLaren,M
+2096,3871ee74-cef4-4691-b9d4-cd7f5ec8fad9,Mouhainem Moe Larbi,M
+2097,ef7550fc-f6ea-4bff-8f89-230d18224532,Michelle Li,
+2098,869cc3d2-8d6a-44a9-aa3e-7a97191a2bb1,Heidi Blackwell,
+2099,2318fc4f-1ee0-4af5-aa2d-da9fce6a8050,Kara Blair,
+2100,61126a5b-a685-4315-ad68-7b5e25454513,Lauren Dahm,F
+2101,ea66e698-8542-4d19-a1c0-346efb446c44,Jackie Leskovar,
+2102,925e1647-b53b-4b1a-9c8b-7f07e206ad52,Hanne Poulsen,
