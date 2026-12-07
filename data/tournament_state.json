@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "mlp": null,
  "ppa": [
   {
@@ -461,19 +461,19 @@
         "Brianna Kemp",
         "Luke Williams"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 2,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         3,
+         2,
          0,
          0,
          0
         ],
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
@@ -503,19 +503,19 @@
         "Bradley Saffran",
         "Francesca Fakidis"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
         ],
         [
          0,
-         0,
+         4,
          0,
          0,
          0
@@ -545,19 +545,19 @@
         "Jacob Bolkowy",
         "Margit Aardmaa"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         12,
          0,
          0,
          0
         ],
         [
-         0,
-         0,
+         8,
+         10,
          0,
          0,
          0
@@ -587,20 +587,20 @@
         "Andrew Tjoa",
         "Janaye Sakkas"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
-         0,
+         10,
+         11,
+         11,
          0,
          0
         ],
         [
-         0,
-         0,
-         0,
+         12,
+         6,
+         3,
          0,
          0
         ]
@@ -627,21 +627,21 @@
        ],
        "n2": [
         "James Kwan",
-        "Lingzhe X"
+        "Sylvie X"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
         ],
         [
-         0,
-         0,
+         3,
+         6,
          0,
          0,
          0
@@ -653,37 +653,79 @@
        "round_text": "Quarter Finals",
        "match_no": 7,
        "seed1": 1,
-       "seed2": 0,
+       "seed2": 9,
        "best_of": 3,
        "p1": [
         "850116be-7d0f-4325-ab06-1f37dd3d1c7e",
         "70c18684-f615-4d05-9aa9-5cbdbd53ab9f"
        ],
        "p2": [
-        "",
-        ""
+        "3d81052b-beb5-43a8-9941-a5595a0be3c8",
+        "2177a8cd-bc2d-4dfd-a6ed-e80eb7bf1cc6"
        ],
        "n1": [
         "Steve Deakin",
         "Carlota Trevino"
        ],
        "n2": [
-        "",
-        ""
+        "Brianna Kemp",
+        "Luke Williams"
        ],
-       "winner": 2,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
         ],
         [
+         9,
+         4,
          0,
          0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 2,
+       "round_text": "Quarter Finals",
+       "match_no": 8,
+       "seed1": 4,
+       "seed2": 5,
+       "best_of": 3,
+       "p1": [
+        "55b78314-2f02-4a0c-83c2-b7cbfd8b4329",
+        "26898786-4fd1-4dd9-bc18-a5c515a6b0ef"
+       ],
+       "p2": [
+        "69633ccf-87be-4975-a578-53d6e166c91b",
+        "1c9a1752-42f3-446c-8527-cdc549cc941c"
+       ],
+       "n1": [
+        "Madalina Grigoriu",
+        "Maverick Messinger"
+       ],
+       "n2": [
+        "Wil Shaffer",
+        "Circa Luna S"
+       ],
+       "winner": 1,
+       "completed_type": 5,
+       "scores": [
+        [
+         11,
+         11,
+         0,
+         0,
+         0
+        ],
+        [
+         1,
+         2,
          0,
          0,
          0
@@ -695,38 +737,38 @@
        "round_text": "Quarter Finals",
        "match_no": 9,
        "seed1": 2,
-       "seed2": 0,
+       "seed2": 7,
        "best_of": 3,
        "p1": [
         "81535c8c-27d9-452c-a72a-61fc9f755b01",
         "96c517f9-9448-441f-8b8b-ba1e432454f6"
        ],
        "p2": [
-        "",
-        ""
+        "9a449e9c-69aa-4a48-8f28-217766ab25f7",
+        "a0581131-7d36-4424-b7f1-a5a4eaaed30f"
        ],
        "n1": [
         "Will Mackinnon",
         "Arisha Ladhani"
        ],
        "n2": [
-        "",
-        ""
+        "Armaan Jiwa Mawji",
+        "Cc Eleven Sacca"
        ],
        "winner": 2,
-       "completed_type": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
-         0,
+         4,
+         11,
+         3,
          0,
          0
         ],
         [
-         0,
-         0,
-         0,
+         11,
+         3,
+         11,
          0,
          0
         ]
@@ -737,37 +779,205 @@
        "round_text": "Quarter Finals",
        "match_no": 10,
        "seed1": 3,
-       "seed2": 0,
+       "seed2": 6,
        "best_of": 3,
        "p1": [
         "cb9ea037-f204-4216-ac56-930a01009166",
         "481d9fef-ed7a-4fc9-9d19-a4f9b5a57d56"
        ],
        "p2": [
-        "",
-        ""
+        "a6f57d71-bf90-48fc-b05b-abe66980a132",
+        "b025eccb-868e-4ce6-a4db-c1082a288b59"
        ],
        "n1": [
         "Matt Burkhardt",
         "Ella Cosma"
        ],
        "n2": [
-        "",
-        ""
+        "Mike Radermacher",
+        "Maddy Rasmusen"
        ],
        "winner": 2,
-       "completed_type": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         5,
+         2,
          0,
          0,
          0
         ],
         [
+         11,
+         11,
          0,
          0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 3,
+       "round_text": "Semi-Finals",
+       "match_no": 17,
+       "seed1": 1,
+       "seed2": 4,
+       "best_of": 3,
+       "p1": [
+        "850116be-7d0f-4325-ab06-1f37dd3d1c7e",
+        "70c18684-f615-4d05-9aa9-5cbdbd53ab9f"
+       ],
+       "p2": [
+        "55b78314-2f02-4a0c-83c2-b7cbfd8b4329",
+        "26898786-4fd1-4dd9-bc18-a5c515a6b0ef"
+       ],
+       "n1": [
+        "Steve Deakin",
+        "Carlota Trevino"
+       ],
+       "n2": [
+        "Madalina Grigoriu",
+        "Maverick Messinger"
+       ],
+       "winner": 1,
+       "completed_type": 5,
+       "scores": [
+        [
+         11,
+         3,
+         11,
+         0,
+         0
+        ],
+        [
+         1,
+         11,
+         5,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 3,
+       "round_text": "Semi-Finals",
+       "match_no": 18,
+       "seed1": 7,
+       "seed2": 6,
+       "best_of": 3,
+       "p1": [
+        "9a449e9c-69aa-4a48-8f28-217766ab25f7",
+        "a0581131-7d36-4424-b7f1-a5a4eaaed30f"
+       ],
+       "p2": [
+        "a6f57d71-bf90-48fc-b05b-abe66980a132",
+        "b025eccb-868e-4ce6-a4db-c1082a288b59"
+       ],
+       "n1": [
+        "Armaan Jiwa Mawji",
+        "Cc Eleven Sacca"
+       ],
+       "n2": [
+        "Mike Radermacher",
+        "Maddy Rasmusen"
+       ],
+       "winner": 2,
+       "completed_type": 5,
+       "scores": [
+        [
+         11,
+         6,
+         3,
+         0,
+         0
+        ],
+        [
+         9,
+         11,
+         11,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 4,
+       "round_text": "Finals",
+       "match_no": 22,
+       "seed1": 1,
+       "seed2": 6,
+       "best_of": 3,
+       "p1": [
+        "850116be-7d0f-4325-ab06-1f37dd3d1c7e",
+        "70c18684-f615-4d05-9aa9-5cbdbd53ab9f"
+       ],
+       "p2": [
+        "a6f57d71-bf90-48fc-b05b-abe66980a132",
+        "b025eccb-868e-4ce6-a4db-c1082a288b59"
+       ],
+       "n1": [
+        "Steve Deakin",
+        "Carlota Trevino"
+       ],
+       "n2": [
+        "Mike Radermacher",
+        "Maddy Rasmusen"
+       ],
+       "winner": 1,
+       "completed_type": 5,
+       "scores": [
+        [
+         11,
+         12,
+         0,
+         0,
+         0
+        ],
+        [
+         5,
+         10,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 5,
+       "round_text": "Bronze",
+       "match_no": 21,
+       "seed1": 2,
+       "seed2": 7,
+       "best_of": 3,
+       "p1": [
+        "81535c8c-27d9-452c-a72a-61fc9f755b01",
+        "96c517f9-9448-441f-8b8b-ba1e432454f6"
+       ],
+       "p2": [
+        "9a449e9c-69aa-4a48-8f28-217766ab25f7",
+        "a0581131-7d36-4424-b7f1-a5a4eaaed30f"
+       ],
+       "n1": [
+        "Will Mackinnon",
+        "Arisha Ladhani"
+       ],
+       "n2": [
+        "Armaan Jiwa Mawji",
+        "Cc Eleven Sacca"
+       ],
+       "winner": 2,
+       "completed_type": 5,
+       "scores": [
+        [
+         8,
+         7,
+         0,
+         0,
+         0
+        ],
+        [
+         11,
+         11,
          0,
          0,
          0
@@ -800,7 +1010,7 @@
        ],
        "n2": [
         "Janaye Sakkas",
-        "Lingzhe X"
+        "Sylvie X"
        ],
        "winner": 1,
        "completed_type": 5,
