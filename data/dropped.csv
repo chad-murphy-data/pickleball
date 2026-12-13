@@ -585,13 +585,23 @@ mixed,2026-08-02,4ed31d8c-2daa-4205-8588-d36a17be6174,2026 Wisconsin PPA Challen
 womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,d124599a-4efd-4a70-b235-a273384fa101,no played games (forfeit/walkover),WOMEN'S PRO DOUBLES MAIN DRAW,PPA
 womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,e0523146-7cc4-4d2c-90f6-ac59e9ffd363,no played games (forfeit/walkover),WOMEN'S PRO DOUBLES MAIN DRAW — Quarter Finals,PPA
 womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,7a7e380c-37ee-4b00-a5cd-489df012ab5d,no played games (forfeit/walkover),WOMEN'S PRO DOUBLES MAIN DRAW — Round 16,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,1dd62931-dd91-4206-a245-dc4b32503d54,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW — Round 32,PPA
 mens,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,b7bac553-56c9-4853-ad03-0fd53299d3cd,no played games (forfeit/walkover),PRO MEN's DOUBLES MAIN DRAW,PPA
 womens,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,09ad9225-3eb3-41e5-a045-53bb1ca97098,no played games (forfeit/walkover),WOMEN'S PRO DOUBLES MAIN DRAW,PPA
 mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3eca3caa-a02b-44bf-9e3b-f132d4d9e951,no played games (forfeit/walkover),PRO MEN's DOUBLES MAIN DRAW,PPA
-womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,f20b58ea-949b-44ab-adb0-2ba41dca5ee1,match not completed (status=1),WOMEN'S PRO DOUBLES MAIN DRAW — Semi-Finals,PPA
-womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,0e824c65-a5e1-4fe0-ad4d-8de620535617,match not completed (status=1),WOMEN'S PRO DOUBLES MAIN DRAW — Semi-Finals,PPA
-mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,cac60890-96cf-4506-89c5-177f5f2bf23a,match not completed (status=1),PRO MEN's DOUBLES MAIN DRAW — Finals,PPA
-mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,5f768b9d-99ac-4ce8-b4e3-adabf2b777b7,match not completed (status=1),PRO MEN's DOUBLES MAIN DRAW — Bronze,PPA
+womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,5349db84-3888-4026-8732-fe8e4b24b0ec,"bracket bye/shell (empty side, no scores)",WOMEN'S PRO DOUBLES MAIN DRAW,PPA
+mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,bd0c62d2-e3c9-412a-b990-c1a94bc2eee2,"bracket bye/shell (empty side, no scores)",PRO MEN's DOUBLES MAIN DRAW,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,d48b7e04-a187-4683-86f3-95eb9da95768,match not completed (status=2),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3a9a7b77-0e43-4744-b1ad-d218a56083e7,match not completed (status=2),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,6d019367-cd96-4123-8702-480208cdcba2,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,58cdc0bb-da93-4245-a8b5-42d231fafb1f,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,8af721e5-9815-4459-b652-a099764170f8,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,e6a74174-25df-4613-aad1-ae28e0401f67,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,ace5de56-880b-4365-ab41-674a07d85b41,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3563791f-4598-4160-842a-b96235d32299,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,23cda441-19db-4d6e-b8fe-f5cfe8ed12cb,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,1e6b9ab0-a016-498c-aac2-95e4e307719b,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW — Semi-Finals,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,04fe6e6e-510b-4257-94c8-05cc0b11f56e,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,6f959a3e-d9da-4203-874b-aa7378f76b15,no played games (forfeit/walkover),,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,4eb7bc51-6b9b-4364-9379-23d721474901,no played games (forfeit/walkover),,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,aa5206e2-5662-4776-9941-bf3fa66e4395,no played games (forfeit/walkover),,PPA
