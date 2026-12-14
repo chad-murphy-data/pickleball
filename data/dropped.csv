@@ -591,17 +591,13 @@ womens,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,09ad92
 mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3eca3caa-a02b-44bf-9e3b-f132d4d9e951,no played games (forfeit/walkover),PRO MEN's DOUBLES MAIN DRAW,PPA
 womens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,5349db84-3888-4026-8732-fe8e4b24b0ec,"bracket bye/shell (empty side, no scores)",WOMEN'S PRO DOUBLES MAIN DRAW,PPA
 mens,2026-12-11,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,bd0c62d2-e3c9-412a-b990-c1a94bc2eee2,"bracket bye/shell (empty side, no scores)",PRO MEN's DOUBLES MAIN DRAW,PPA
-mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,d48b7e04-a187-4683-86f3-95eb9da95768,match not completed (status=2),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
-mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3a9a7b77-0e43-4744-b1ad-d218a56083e7,match not completed (status=2),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
-mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,6d019367-cd96-4123-8702-480208cdcba2,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW — Quarter Finals,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,db0fbb39-48c3-4e9d-a202-5edb9e9fe861,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3563791f-4598-4160-842a-b96235d32299,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,9bb4153c-0082-434e-a95f-5de9dd305e99,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
 mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,58cdc0bb-da93-4245-a8b5-42d231fafb1f,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
-mixed,2026-12-13,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,8af721e5-9815-4459-b652-a099764170f8,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
-mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,e6a74174-25df-4613-aad1-ae28e0401f67,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
 mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,ace5de56-880b-4365-ab41-674a07d85b41,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
-mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,3563791f-4598-4160-842a-b96235d32299,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
-mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,23cda441-19db-4d6e-b8fe-f5cfe8ed12cb,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
-mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,1e6b9ab0-a016-498c-aac2-95e4e307719b,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW — Semi-Finals,PPA
-mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,04fe6e6e-510b-4257-94c8-05cc0b11f56e,match not completed (status=1),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,e6a74174-25df-4613-aad1-ae28e0401f67,no played games (forfeit/walkover),PRO MIXED DOUBLES MAIN DRAW,PPA
+mixed,2026-12-12,52db97aa-e2cd-4fc9-80ac-22ec0058cccb,PPA125 - ADELAIDE,,bfeda746-9e96-49f3-a32b-128e3e9f9644,"bracket bye/shell (empty side, no scores)",PRO MIXED DOUBLES MAIN DRAW,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,6f959a3e-d9da-4203-874b-aa7378f76b15,no played games (forfeit/walkover),,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,4eb7bc51-6b9b-4364-9379-23d721474901,no played games (forfeit/walkover),,PPA
 mens,2026-01-10,55041931-39e8-4537-84b0-502546dcfaa6,2026 Punta Gorda PPA Challenger,,aa5206e2-5662-4776-9941-bf3fa66e4395,no played games (forfeit/walkover),,PPA
@@ -820,6 +816,43 @@ mens,2026-01-20,a87739fb-9ea8-4572-9944-ec10f355b9c0,PPA Tour: Indoor National C
 mixed,2026-01-20,a87739fb-9ea8-4572-9944-ec10f355b9c0,PPA Tour: Indoor National Championships,,5b05b678-5877-4292-ab76-86a3ad78efbb,no played games (forfeit/walkover),Round 64,PPA
 mixed,2026-01-22,a87739fb-9ea8-4572-9944-ec10f355b9c0,PPA Tour: Indoor National Championships,,7768a200-8f09-4c82-8c9c-f48a36d3a53a,no played games (forfeit/walkover),Round 16,PPA
 mixed,2026-01-25,a87739fb-9ea8-4572-9944-ec10f355b9c0,PPA Tour: Indoor National Championships,,6274fc79-fd13-410a-8a3c-59a3a3787fd4,no played games (forfeit/walkover),Bronze,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,3d4ecd15-d3bb-4e2d-8551-eec9c28e9da8,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,0959cfdc-c3b5-45d2-a2c0-943a0f101a3b,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,4b673450-5af2-4910-a44f-14bfe91b4181,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,4e4511d3-5645-489f-85bd-b92b193a3d9a,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,6812aa1d-e80a-432d-8d20-d069921c5ab1,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,84ff8ee7-3b83-421a-ac3b-67a4cc97b783,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,cb727c8e-17c3-4eae-9d45-66c69c3482b3,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,ca447660-df9c-418b-b69f-5aed36f1ff6a,match not completed (status=1),Qualifier — Round 32,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,b45c4961-9d20-45be-abc8-217061886490,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,d001e800-8b15-410b-9d64-a17114fcecdb,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,b08a04d3-7a18-43e6-b1c7-6f5e7b9e3d93,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,a112db64-25a1-414e-b417-1248a7f9e457,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,8efc7c6b-01ea-4635-bc27-275dce5c2c04,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,7aefdd70-533a-4500-8ed2-c155115abee1,match not completed (status=1),Qualifier — Round 16,PPA
+mixed,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,43711f06-c396-4a08-8fde-b0fb2761e792,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,eeb0f3ee-b8b6-4841-a74c-e1929339184a,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,a46643ce-ff27-474a-98d0-acf2d14d1bdd,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,a40d371f-b109-48ad-99a2-9cd1221292c9,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,9d3b8f5c-8e22-44e4-8a58-3dbf20ed400c,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,8fd250e8-0a07-45a8-9ab7-0770b01f198c,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,8b94dc18-2f27-479b-b596-81b66a24bb7d,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,74dde746-0bca-476c-9a98-d6ed17101ed2,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,510e61c8-73bb-4119-a800-84742b15fb95,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,3f3685d4-c1a5-4de3-869e-29f75f46bc0d,match not completed (status=1),Qualifier — Round 32,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,027a1f09-0bc7-44d2-b394-7106bef230a0,match not completed (status=1),Qualifier — Round 32,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,a68ea6b0-a783-4c1e-843b-93e2627651dc,no played games (forfeit/walkover),Qualifier — Quarter Finals,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,98d0f98d-210e-482f-984a-7a63c42f4d5c,"bracket bye/shell (empty side, no scores)",Qualifier — Quarter Finals,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,8f959f91-eb3a-4e5a-b9be-a5bc3dfc99a6,match not completed (status=1),Qualifier — Round 16,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,681242c1-d6c4-4d37-b002-c89a48dc333d,match not completed (status=1),Qualifier — Round 16,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,2528c97c-937d-4796-8434-f3de8f8398fd,no played games (forfeit/walkover),Qualifier — Quarter Finals,PPA
+womens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,2324f8b2-a83f-4a9d-b940-df92e8ef21ce,"bracket bye/shell (empty side, no scores)",Qualifier — Quarter Finals,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,6bc8ae77-0e78-4dea-9d28-036995cc7b46,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,ac364177-d45e-4239-a576-368dcd5f6fcc,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,b8ec792a-acbb-4a88-a74f-2e2276a0c87d,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,bdc017e5-9961-4b4a-8dd9-284a11b486e3,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,be9481a4-a7e2-4dfe-81ad-814918dee6fe,match not completed (status=1),Qualifier — Round 16,PPA
+mens,2026-12-14,a8e10e11-f095-4801-b723-c9727db529b0,PPA Tour: Veolia Malibu Showcase,,cf920e8f-072b-4b20-89bd-d37731a938b5,match not completed (status=1),Qualifier — Round 16,PPA
 mixed,2026-11-02,ad262b1f-ea62-4dcc-af59-69732a97107c,2026 Opendoor Pickleball World Championships,,8953ba4d-0400-4479-b756-0c282a91945b,no played games (forfeit/walkover),Qualifier — Round 64,PPA
 mixed,2026-11-02,ad262b1f-ea62-4dcc-af59-69732a97107c,2026 Opendoor Pickleball World Championships,,35987632-74ac-4581-be2e-7dcc6fd41aad,no played games (forfeit/walkover),Qualifier — Round 64,PPA
 mixed,2026-11-02,ad262b1f-ea62-4dcc-af59-69732a97107c,2026 Opendoor Pickleball World Championships,,62127893-d6e8-404a-b27e-48f49f02368f,no played games (forfeit/walkover),Qualifier — Quarter Finals,PPA
