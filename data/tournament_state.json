@@ -1,903 +1,7 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "mlp": null,
  "ppa": [
-  {
-   "tournament": "PPA125 - ADELAIDE",
-   "id": "52db97aa-e2cd-4fc9-80ac-22ec0058cccb",
-   "dates": [
-    "2026-12-13"
-   ],
-   "divisions": [
-    {
-     "title": "PRO MIXED DOUBLES MAIN DRAW",
-     "matches": [
-      {
-       "round": 1,
-       "round_text": "Round 32",
-       "match_no": 1,
-       "seed1": 17,
-       "seed2": 16,
-       "best_of": 3,
-       "p1": [
-        "c60f11f5-00e1-443f-bc7e-6d9648236353",
-        "d6e5128d-ebb9-4714-b63f-0785d5a9bcca"
-       ],
-       "p2": [
-        "175bdc48-c091-400f-8357-131f0a7fa4fc",
-        "b727f105-6e45-41a0-8a90-9e054d6b899f"
-       ],
-       "n1": [
-        "Alexis Cooper",
-        "Hamish Bartos"
-       ],
-       "n2": [
-        "David Phetmixay",
-        "Amy Morris"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         2,
-         4,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 1,
-       "round_text": "Round 32",
-       "match_no": 2,
-       "seed1": 13,
-       "seed2": 21,
-       "best_of": 3,
-       "p1": [
-        "6e8d0d7a-db5f-4d7a-9d16-1b1dc6d7a051",
-        "2adf9a96-2b76-47e2-a9d1-739b146aaf24"
-       ],
-       "p2": [
-        "1a192c3a-9698-4523-8bee-bcfb4f242098",
-        "8ce9bfe5-9d1a-43ed-a878-adc49f71d8fa"
-       ],
-       "n1": [
-        "Alexandra Havas",
-        "Ryan Morris"
-       ],
-       "n2": [
-        "Kelly Martin",
-        "Drew Woff"
-       ],
-       "winner": 1,
-       "completed_type": 13,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         4,
-         2,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 1,
-       "round_text": "Round 32",
-       "match_no": 3,
-       "seed1": 12,
-       "seed2": 19,
-       "best_of": 3,
-       "p1": [
-        "c5c19236-2414-46ea-8b80-4a266c1a35c5",
-        "116eb772-477c-4f58-a37a-a3878913d8ee"
-       ],
-       "p2": [
-        "c15ef46e-9ce1-4238-b2a2-11d999878117",
-        "ad8444b9-82c2-4948-a4bd-37c846be33b9"
-       ],
-       "n1": [
-        "Aaron Blitz",
-        "Belinda Crane"
-       ],
-       "n2": [
-        "Sophie-louise Boorer",
-        "Sam Tarrant"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         8,
-         11,
-         0,
-         0
-        ],
-        [
-         7,
-         11,
-         4,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 1,
-       "round_text": "Round 32",
-       "match_no": 4,
-       "seed1": 15,
-       "seed2": 18,
-       "best_of": 3,
-       "p1": [
-        "f5739f79-9c08-457d-9203-47c2855125ee",
-        "b3b5c321-caa3-4051-8716-cc07f6def722"
-       ],
-       "p2": [
-        "9b59810d-b420-4145-aa1f-6eb2ec8623a2",
-        "5424f283-5a9d-4630-a6e6-d37de36fc5ce"
-       ],
-       "n1": [
-        "Jieyi Chen",
-        "Liam Lamb"
-       ],
-       "n2": [
-        "Jack Burden",
-        "Gemma Elliott"
-       ],
-       "winner": 1,
-       "completed_type": 13,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         7,
-         3,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 1,
-       "round_text": "Round 32",
-       "match_no": 5,
-       "seed1": 14,
-       "seed2": 22,
-       "best_of": 3,
-       "p1": [
-        "8f937eab-4d95-403b-9876-50cf9dfb1e43",
-        "f23d73ce-b2df-45e0-8252-b3e450c73d92"
-       ],
-       "p2": [
-        "c2ba478a-40e3-4773-bf29-64280673e2ff",
-        "332788c7-917a-4e7f-a20c-e2881cb882db"
-       ],
-       "n1": [
-        "Kyle Anderson",
-        "Rosa Morris"
-       ],
-       "n2": [
-        "Kinnaly Sengchanh",
-        "Stefan Norodom"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         8,
-         12,
-         9,
-         0,
-         0
-        ],
-        [
-         11,
-         10,
-         11,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 7,
-       "seed1": 8,
-       "seed2": 9,
-       "best_of": 3,
-       "p1": [
-        "8e7a29ce-455d-4987-a967-246f45757a7c",
-        "624b9eb1-b561-41a6-8862-c5c8bc1e08d1"
-       ],
-       "p2": [
-        "8195f88c-9147-4c08-a57b-2799c88a7d9c",
-        "63f0decc-0e98-4c9a-8053-bf4291cd6bd1"
-       ],
-       "n1": [
-        "Naomi Tran",
-        "Brian Tran"
-       ],
-       "n2": [
-        "Chelsea Olditch",
-        "Oliver Gray"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         0,
-         4,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 8,
-       "seed1": 7,
-       "seed2": 10,
-       "best_of": 3,
-       "p1": [
-        "bc3a722a-6e13-4799-9036-e3d4beee6240",
-        "a770fd12-8c42-4b11-a19a-7a962828391b"
-       ],
-       "p2": [
-        "d212fa85-d1ac-464b-9574-8439425e061d",
-        "fd7296df-98aa-499f-9d3b-9d52e31c4f9c"
-       ],
-       "n1": [
-        "Bernadette Massih",
-        "Jason Taylor"
-       ],
-       "n2": [
-        "Lachy Donnelly",
-        "Aleisha Horridge"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         5,
-         5,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 9,
-       "seed1": 1,
-       "seed2": 17,
-       "best_of": 3,
-       "p1": [
-        "2c4de762-88d6-47c3-8b2b-af562c5d1f93",
-        "a51b59c5-1a13-4472-821a-eb9866e72adf"
-       ],
-       "p2": [
-        "c60f11f5-00e1-443f-bc7e-6d9648236353",
-        "d6e5128d-ebb9-4714-b63f-0785d5a9bcca"
-       ],
-       "n1": [
-        "Danni-Elle Townsend",
-        "Joey Wild"
-       ],
-       "n2": [
-        "Alexis Cooper",
-        "Hamish Bartos"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         0,
-         5,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 10,
-       "seed1": 4,
-       "seed2": 13,
-       "best_of": 3,
-       "p1": [
-        "cda7df21-9bc5-4986-b080-122b97324ae9",
-        "6cbf25ef-655b-4883-91dc-cba9256545a7"
-       ],
-       "p2": [
-        "6e8d0d7a-db5f-4d7a-9d16-1b1dc6d7a051",
-        "2adf9a96-2b76-47e2-a9d1-739b146aaf24"
-       ],
-       "n1": [
-        "Liam Jesperson",
-        "Sarah Burr"
-       ],
-       "n2": [
-        "Alexandra Havas",
-        "Ryan Morris"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         4,
-         4,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 11,
-       "seed1": 5,
-       "seed2": 12,
-       "best_of": 3,
-       "p1": [
-        "fc9e5496-9afd-4473-8713-303669096a99",
-        "645fef2e-5e60-4264-bbd4-dd99378b4a7d"
-       ],
-       "p2": [
-        "c5c19236-2414-46ea-8b80-4a266c1a35c5",
-        "116eb772-477c-4f58-a37a-a3878913d8ee"
-       ],
-       "n1": [
-        "Tayah Cross",
-        "Josh Barber"
-       ],
-       "n2": [
-        "Aaron Blitz",
-        "Belinda Crane"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         9,
-         11,
-         11,
-         0,
-         0
-        ],
-        [
-         11,
-         4,
-         2,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 12,
-       "seed1": 2,
-       "seed2": 15,
-       "best_of": 3,
-       "p1": [
-        "051f5c82-82ce-4ab8-b4f8-36976638a89b",
-        "9e2a5ee1-cdc9-4635-a15a-540ee99192b7"
-       ],
-       "p2": [
-        "f5739f79-9c08-457d-9203-47c2855125ee",
-        "b3b5c321-caa3-4051-8716-cc07f6def722"
-       ],
-       "n1": [
-        "Sahra Dennehy",
-        "Mitchell Hargreaves"
-       ],
-       "n2": [
-        "Jieyi Chen",
-        "Liam Lamb"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         0,
-         3,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 13,
-       "seed1": 3,
-       "seed2": 22,
-       "best_of": 3,
-       "p1": [
-        "87aab5b2-a93e-4cec-89c9-0d0cc3802318",
-        "d0d6d65c-6a52-4676-8c71-281d29a8db01"
-       ],
-       "p2": [
-        "c2ba478a-40e3-4773-bf29-64280673e2ff",
-        "332788c7-917a-4e7f-a20c-e2881cb882db"
-       ],
-       "n1": [
-        "Kaitlynn Hart",
-        "Harrison Brown"
-       ],
-       "n2": [
-        "Kinnaly Sengchanh",
-        "Stefan Norodom"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         1,
-         1,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 2,
-       "round_text": "Round 16",
-       "match_no": 14,
-       "seed1": 6,
-       "seed2": 20,
-       "best_of": 3,
-       "p1": [
-        "f72c029b-444a-49f1-a4f7-7bea007dc8ba",
-        "bce96858-ab10-4ff3-9692-d32eab2a5b3b"
-       ],
-       "p2": [
-        "89ede03a-704d-4a89-a873-58ef03696882",
-        "3890de53-0d8e-496f-b9ea-603e341055f7"
-       ],
-       "n1": [
-        "Jose Farias",
-        "Talia Saunders"
-       ],
-       "n2": [
-        "Christopher Hoang",
-        "Winnie Giam"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         0,
-         1,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 3,
-       "round_text": "Quarter Finals",
-       "match_no": 25,
-       "seed1": 1,
-       "seed2": 8,
-       "best_of": 3,
-       "p1": [
-        "2c4de762-88d6-47c3-8b2b-af562c5d1f93",
-        "a51b59c5-1a13-4472-821a-eb9866e72adf"
-       ],
-       "p2": [
-        "8e7a29ce-455d-4987-a967-246f45757a7c",
-        "624b9eb1-b561-41a6-8862-c5c8bc1e08d1"
-       ],
-       "n1": [
-        "Danni-Elle Townsend",
-        "Joey Wild"
-       ],
-       "n2": [
-        "Naomi Tran",
-        "Brian Tran"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         11,
-         0,
-         0
-        ],
-        [
-         13,
-         5,
-         1,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 3,
-       "round_text": "Quarter Finals",
-       "match_no": 26,
-       "seed1": 4,
-       "seed2": 5,
-       "best_of": 3,
-       "p1": [
-        "cda7df21-9bc5-4986-b080-122b97324ae9",
-        "6cbf25ef-655b-4883-91dc-cba9256545a7"
-       ],
-       "p2": [
-        "fc9e5496-9afd-4473-8713-303669096a99",
-        "645fef2e-5e60-4264-bbd4-dd99378b4a7d"
-       ],
-       "n1": [
-        "Liam Jesperson",
-        "Sarah Burr"
-       ],
-       "n2": [
-        "Tayah Cross",
-        "Josh Barber"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         9,
-         8,
-         0,
-         0,
-         0
-        ],
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 3,
-       "round_text": "Quarter Finals",
-       "match_no": 27,
-       "seed1": 2,
-       "seed2": 7,
-       "best_of": 3,
-       "p1": [
-        "051f5c82-82ce-4ab8-b4f8-36976638a89b",
-        "9e2a5ee1-cdc9-4635-a15a-540ee99192b7"
-       ],
-       "p2": [
-        "bc3a722a-6e13-4799-9036-e3d4beee6240",
-        "a770fd12-8c42-4b11-a19a-7a962828391b"
-       ],
-       "n1": [
-        "Sahra Dennehy",
-        "Mitchell Hargreaves"
-       ],
-       "n2": [
-        "Bernadette Massih",
-        "Jason Taylor"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         4,
-         1,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 3,
-       "round_text": "Quarter Finals",
-       "match_no": 28,
-       "seed1": 3,
-       "seed2": 6,
-       "best_of": 3,
-       "p1": [
-        "87aab5b2-a93e-4cec-89c9-0d0cc3802318",
-        "d0d6d65c-6a52-4676-8c71-281d29a8db01"
-       ],
-       "p2": [
-        "f72c029b-444a-49f1-a4f7-7bea007dc8ba",
-        "bce96858-ab10-4ff3-9692-d32eab2a5b3b"
-       ],
-       "n1": [
-        "Kaitlynn Hart",
-        "Harrison Brown"
-       ],
-       "n2": [
-        "Jose Farias",
-        "Talia Saunders"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         6,
-         5,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 35,
-       "seed1": 1,
-       "seed2": 5,
-       "best_of": 3,
-       "p1": [
-        "2c4de762-88d6-47c3-8b2b-af562c5d1f93",
-        "a51b59c5-1a13-4472-821a-eb9866e72adf"
-       ],
-       "p2": [
-        "fc9e5496-9afd-4473-8713-303669096a99",
-        "645fef2e-5e60-4264-bbd4-dd99378b4a7d"
-       ],
-       "n1": [
-        "Danni-Elle Townsend",
-        "Joey Wild"
-       ],
-       "n2": [
-        "Tayah Cross",
-        "Josh Barber"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         5,
-         3,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 36,
-       "seed1": 2,
-       "seed2": 3,
-       "best_of": 3,
-       "p1": [
-        "051f5c82-82ce-4ab8-b4f8-36976638a89b",
-        "9e2a5ee1-cdc9-4635-a15a-540ee99192b7"
-       ],
-       "p2": [
-        "87aab5b2-a93e-4cec-89c9-0d0cc3802318",
-        "d0d6d65c-6a52-4676-8c71-281d29a8db01"
-       ],
-       "n1": [
-        "Sahra Dennehy",
-        "Mitchell Hargreaves"
-       ],
-       "n2": [
-        "Kaitlynn Hart",
-        "Harrison Brown"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         8,
-         2,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 5,
-       "round_text": "Finals",
-       "match_no": 39,
-       "seed1": 1,
-       "seed2": 2,
-       "best_of": 3,
-       "p1": [
-        "2c4de762-88d6-47c3-8b2b-af562c5d1f93",
-        "a51b59c5-1a13-4472-821a-eb9866e72adf"
-       ],
-       "p2": [
-        "051f5c82-82ce-4ab8-b4f8-36976638a89b",
-        "9e2a5ee1-cdc9-4635-a15a-540ee99192b7"
-       ],
-       "n1": [
-        "Danni-Elle Townsend",
-        "Joey Wild"
-       ],
-       "n2": [
-        "Sahra Dennehy",
-        "Mitchell Hargreaves"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         12,
-         9,
-         11,
-         0,
-         0
-        ],
-        [
-         10,
-         11,
-         6,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 7,
-       "round_text": "Bronze",
-       "match_no": 38,
-       "seed1": 5,
-       "seed2": 3,
-       "best_of": 3,
-       "p1": [
-        "fc9e5496-9afd-4473-8713-303669096a99",
-        "645fef2e-5e60-4264-bbd4-dd99378b4a7d"
-       ],
-       "p2": [
-        "87aab5b2-a93e-4cec-89c9-0d0cc3802318",
-        "d0d6d65c-6a52-4676-8c71-281d29a8db01"
-       ],
-       "n1": [
-        "Tayah Cross",
-        "Josh Barber"
-       ],
-       "n2": [
-        "Kaitlynn Hart",
-        "Harrison Brown"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         5,
-         5,
-         0,
-         0,
-         0
-        ],
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
   {
    "tournament": "PPA Tour: Veolia Malibu Showcase",
    "id": "a8e10e11-f095-4801-b723-c9727db529b0",
@@ -907,7 +11,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "divisions": [
     {
@@ -1860,20 +965,20 @@
         "Will Mackinnon",
         "Alex Emery"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 2,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
-         0,
+         11,
+         5,
+         3,
          0,
          0
         ],
         [
-         0,
-         0,
-         0,
+         9,
+         11,
+         11,
          0,
          0
         ]
@@ -1902,8 +1007,92 @@
         "Jaume Martinez Vich",
         "Elliott Schupp"
        ],
+       "winner": 2,
+       "completed_type": 5,
+       "scores": [
+        [
+         11,
+         3,
+         6,
+         0,
+         0
+        ],
+        [
+         8,
+         11,
+         11,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 5,
+       "round_text": "Finals",
+       "match_no": 26,
+       "seed1": 20,
+       "seed2": 3,
+       "best_of": 3,
+       "p1": [
+        "81535c8c-27d9-452c-a72a-61fc9f755b01",
+        "5c817399-aea7-481d-9a83-aab7431eabc1"
+       ],
+       "p2": [
+        "cc8832b9-9a8f-4cbc-8eff-b20e9a7ff09a",
+        "4fdcaa8b-8ebf-4cba-b759-d7c8e9d55ec0"
+       ],
+       "n1": [
+        "Will Mackinnon",
+        "Alex Emery"
+       ],
+       "n2": [
+        "Jaume Martinez Vich",
+        "Elliott Schupp"
+       ],
        "winner": 0,
        "completed_type": 1,
+       "scores": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 6,
+       "round_text": "Bronze",
+       "match_no": 25,
+       "seed1": 9,
+       "seed2": 8,
+       "best_of": 3,
+       "p1": [
+        "1bab49f1-6891-4d3e-8f77-42aa4fc1d18e",
+        "9ce32de7-16c9-4786-a7b0-8c1c2c623d69"
+       ],
+       "p2": [
+        "06ba18e0-687b-4aa3-822d-1c86981f576b",
+        "dc7f6ac5-f007-4b8f-b343-95e524dc7d0a"
+       ],
+       "n1": [
+        "Mohaned Alhouni",
+        "Rafael Lenhard"
+       ],
+       "n2": [
+        "Rafa Hewett",
+        "Luc Pham"
+       ],
+       "winner": 0,
+       "completed_type": 6,
        "scores": [
         [
          0,
@@ -4558,20 +3747,20 @@
         "CJ Klinger",
         "Kiora Kunimoto"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 2,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
-         0,
+         11,
+         8,
+         9,
          0,
          0
         ],
         [
-         0,
-         0,
-         0,
+         8,
+         11,
+         11,
          0,
          0
         ]
@@ -4600,8 +3789,92 @@
         "John Lucian Goins",
         "Alix Truong"
        ],
+       "winner": 2,
+       "completed_type": 5,
+       "scores": [
+        [
+         6,
+         6,
+         0,
+         0,
+         0
+        ],
+        [
+         11,
+         11,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 6,
+       "round_text": "Finals",
+       "match_no": 42,
+       "seed1": 3,
+       "seed2": 5,
+       "best_of": 3,
+       "p1": [
+        "ead35052-7367-4296-96d4-064f546cc2b9",
+        "a95df9a8-772c-4dbf-8c28-e200b7308584"
+       ],
+       "p2": [
+        "e96d9339-cfb6-473d-bcb3-23f2887a3e0f",
+        "646f7432-e6ad-4ccf-95ee-a0e5d9514d28"
+       ],
+       "n1": [
+        "CJ Klinger",
+        "Kiora Kunimoto"
+       ],
+       "n2": [
+        "John Lucian Goins",
+        "Alix Truong"
+       ],
        "winner": 0,
        "completed_type": 1,
+       "scores": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 7,
+       "round_text": "Bronze",
+       "match_no": 41,
+       "seed1": 7,
+       "seed2": 17,
+       "best_of": 3,
+       "p1": [
+        "efe9989b-5864-48c2-806c-06697024e1da",
+        "ff38654d-daae-4bad-a1a7-690e4e5706eb"
+       ],
+       "p2": [
+        "3e6b668a-8d26-4424-9420-3ceb18486b65",
+        "763b4d27-8140-47cd-86f5-982706cd4ebb"
+       ],
+       "n1": [
+        "Allyce Jones",
+        "Connor Garnett"
+       ],
+       "n2": [
+        "Daria Walczak",
+        "Michael Loyd"
+       ],
+       "winner": 0,
+       "completed_type": 6,
        "scores": [
         [
          0,
@@ -6206,19 +5479,19 @@
         "Xiao Yi Wang-Beckvall",
         "Kiora Kunimoto"
        ],
-       "winner": 0,
-       "completed_type": 1,
+       "winner": 1,
+       "completed_type": 5,
        "scores": [
         [
-         0,
-         0,
+         11,
+         11,
          0,
          0,
          0
         ],
         [
-         0,
-         0,
+         2,
+         4,
          0,
          0,
          0
@@ -6248,8 +5521,92 @@
         "Carlota Trevino",
         "Isabella Dunlap"
        ],
+       "winner": 2,
+       "completed_type": 5,
+       "scores": [
+        [
+         0,
+         7,
+         0,
+         0,
+         0
+        ],
+        [
+         11,
+         11,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 5,
+       "round_text": "Finals",
+       "match_no": 20,
+       "seed1": 1,
+       "seed2": 6,
+       "best_of": 3,
+       "p1": [
+        "646f7432-e6ad-4ccf-95ee-a0e5d9514d28",
+        "55ed7e0a-ff2d-4ac2-aad6-b6772ef4f448"
+       ],
+       "p2": [
+        "70c18684-f615-4d05-9aa9-5cbdbd53ab9f",
+        "719e2d3b-d10d-402d-a195-41f072214679"
+       ],
+       "n1": [
+        "Alix Truong",
+        "Layne Sleeth"
+       ],
+       "n2": [
+        "Carlota Trevino",
+        "Isabella Dunlap"
+       ],
        "winner": 0,
        "completed_type": 1,
+       "scores": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         0,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "round": 6,
+       "round_text": "Bronze",
+       "match_no": 19,
+       "seed1": 3,
+       "seed2": 8,
+       "best_of": 3,
+       "p1": [
+        "5a2bcefc-c495-4a2d-b3cc-03b6cdecd84f",
+        "a95df9a8-772c-4dbf-8c28-e200b7308584"
+       ],
+       "p2": [
+        "574957ae-e8d5-486e-aabc-a1cc6a392f8d",
+        "dba7cf49-9f57-43e3-878d-a63ced26a243"
+       ],
+       "n1": [
+        "Xiao Yi Wang-Beckvall",
+        "Kiora Kunimoto"
+       ],
+       "n2": [
+        "Jalina Ingram",
+        "Jaeda Minniefield"
+       ],
+       "winner": 0,
+       "completed_type": 6,
        "scores": [
         [
          0,
