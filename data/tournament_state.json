@@ -1,102 +1,17 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "mlp": null,
  "ppa": [
   {
    "tournament": "PPA Tour: Veolia Malibu Showcase",
    "id": "a8e10e11-f095-4801-b723-c9727db529b0",
    "dates": [
-    "2026-12-19",
     "2026-12-20"
    ],
    "divisions": [
     {
      "title": "Mens Doubles Pro Main Draw",
      "matches": [
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 23,
-       "seed1": 9,
-       "seed2": 20,
-       "best_of": 3,
-       "p1": [
-        "1bab49f1-6891-4d3e-8f77-42aa4fc1d18e",
-        "9ce32de7-16c9-4786-a7b0-8c1c2c623d69"
-       ],
-       "p2": [
-        "81535c8c-27d9-452c-a72a-61fc9f755b01",
-        "5c817399-aea7-481d-9a83-aab7431eabc1"
-       ],
-       "n1": [
-        "Mohaned Alhouni",
-        "Rafael Lenhard"
-       ],
-       "n2": [
-        "Will Mackinnon",
-        "Alex Emery"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         5,
-         3,
-         0,
-         0
-        ],
-        [
-         9,
-         11,
-         11,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 24,
-       "seed1": 8,
-       "seed2": 3,
-       "best_of": 3,
-       "p1": [
-        "06ba18e0-687b-4aa3-822d-1c86981f576b",
-        "dc7f6ac5-f007-4b8f-b343-95e524dc7d0a"
-       ],
-       "p2": [
-        "cc8832b9-9a8f-4cbc-8eff-b20e9a7ff09a",
-        "4fdcaa8b-8ebf-4cba-b759-d7c8e9d55ec0"
-       ],
-       "n1": [
-        "Rafa Hewett",
-        "Luc Pham"
-       ],
-       "n2": [
-        "Jaume Martinez Vich",
-        "Elliott Schupp"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         3,
-         6,
-         0,
-         0
-        ],
-        [
-         8,
-         11,
-         11,
-         0,
-         0
-        ]
-       ]
-      },
       {
        "round": 5,
        "round_text": "Finals",
@@ -187,90 +102,6 @@
      "title": "Mixed Doubles Pro Main Draw",
      "matches": [
       {
-       "round": 5,
-       "round_text": "Semi-Finals",
-       "match_no": 39,
-       "seed1": 7,
-       "seed2": 3,
-       "best_of": 3,
-       "p1": [
-        "efe9989b-5864-48c2-806c-06697024e1da",
-        "ff38654d-daae-4bad-a1a7-690e4e5706eb"
-       ],
-       "p2": [
-        "ead35052-7367-4296-96d4-064f546cc2b9",
-        "a95df9a8-772c-4dbf-8c28-e200b7308584"
-       ],
-       "n1": [
-        "Allyce Jones",
-        "Connor Garnett"
-       ],
-       "n2": [
-        "CJ Klinger",
-        "Kiora Kunimoto"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         8,
-         9,
-         0,
-         0
-        ],
-        [
-         8,
-         11,
-         11,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 5,
-       "round_text": "Semi-Finals",
-       "match_no": 40,
-       "seed1": 17,
-       "seed2": 5,
-       "best_of": 3,
-       "p1": [
-        "3e6b668a-8d26-4424-9420-3ceb18486b65",
-        "763b4d27-8140-47cd-86f5-982706cd4ebb"
-       ],
-       "p2": [
-        "e96d9339-cfb6-473d-bcb3-23f2887a3e0f",
-        "646f7432-e6ad-4ccf-95ee-a0e5d9514d28"
-       ],
-       "n1": [
-        "Daria Walczak",
-        "Michael Loyd"
-       ],
-       "n2": [
-        "John Lucian Goins",
-        "Alix Truong"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         6,
-         6,
-         0,
-         0,
-         0
-        ],
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
        "round": 6,
        "round_text": "Finals",
        "match_no": 42,
@@ -359,90 +190,6 @@
     {
      "title": "Womens Doubles Pro Main Draw",
      "matches": [
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 17,
-       "seed1": 1,
-       "seed2": 3,
-       "best_of": 3,
-       "p1": [
-        "646f7432-e6ad-4ccf-95ee-a0e5d9514d28",
-        "55ed7e0a-ff2d-4ac2-aad6-b6772ef4f448"
-       ],
-       "p2": [
-        "5a2bcefc-c495-4a2d-b3cc-03b6cdecd84f",
-        "a95df9a8-772c-4dbf-8c28-e200b7308584"
-       ],
-       "n1": [
-        "Alix Truong",
-        "Layne Sleeth"
-       ],
-       "n2": [
-        "Xiao Yi Wang-Beckvall",
-        "Kiora Kunimoto"
-       ],
-       "winner": 1,
-       "completed_type": 5,
-       "scores": [
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ],
-        [
-         2,
-         4,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
-      {
-       "round": 4,
-       "round_text": "Semi-Finals",
-       "match_no": 18,
-       "seed1": 8,
-       "seed2": 6,
-       "best_of": 3,
-       "p1": [
-        "574957ae-e8d5-486e-aabc-a1cc6a392f8d",
-        "dba7cf49-9f57-43e3-878d-a63ced26a243"
-       ],
-       "p2": [
-        "70c18684-f615-4d05-9aa9-5cbdbd53ab9f",
-        "719e2d3b-d10d-402d-a195-41f072214679"
-       ],
-       "n1": [
-        "Jalina Ingram",
-        "Jaeda Minniefield"
-       ],
-       "n2": [
-        "Carlota Trevino",
-        "Isabella Dunlap"
-       ],
-       "winner": 2,
-       "completed_type": 5,
-       "scores": [
-        [
-         0,
-         7,
-         0,
-         0,
-         0
-        ],
-        [
-         11,
-         11,
-         0,
-         0,
-         0
-        ]
-       ]
-      },
       {
        "round": 5,
        "round_text": "Finals",
